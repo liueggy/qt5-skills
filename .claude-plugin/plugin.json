@@ -1,0 +1,8 @@
+{
+  "name": "qt5-development-skills",
+  "description": "Agentic engineering skills for Qt5 software development, including Qt C++/QML code review, QML coding, project setup (qmake + CMake), and documentation. Adapted for Qt5 from the official Qt Company agent-skills.",
+  "version": "1.0.0",
+  "author": {
+    "name": "LiuEggy (adapted from Qt Company)"
+  }
+}
